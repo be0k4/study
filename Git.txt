@@ -64,4 +64,7 @@ gitについて
 	git commit --amend --no-edit　ステージング済みのファイルを過去のコミットに含む
 	git push --force-with-lease　履歴を上書きする
 
-	
+・2つ前のコミットを変更
+	git rebase -i HEAD~3 直近3コミットを対象に対話型リベースを開く（エディタで指示書が表示される）
+	最新のコミットを、2つ前のコミットの下へ移動し、 先頭のpickをfixupに変更して保存
+	すでにリモートへ push 済みであれば、`git push --force-with-lease` で反映する
